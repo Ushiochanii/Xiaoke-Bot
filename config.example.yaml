@@ -1,0 +1,12 @@
+# 架构配置示例，仅用于说明设计，不是 AstrBot 可直接加载的配置。
+chat:
+  framework: astrbot
+  adapter: onebot11
+  group_reply: mention_only
+  enabled_groups: []
+inference:
+  backend: colab
+  model: Qwen/Qwen2.5-0.5B-Instruct
+  start_on_demand: true
+  idle_timeout_minutes: 30 # 计划值，尚未完成长期验收
+  release_runtime: true
