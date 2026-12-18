@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials*.json
+tokens*.json
+logs/
+data/
+__pycache__/
