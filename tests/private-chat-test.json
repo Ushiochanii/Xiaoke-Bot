@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-18",
+  "type": "assisted_private_chat_round_trip",
+  "framework_integration": "not_yet_automated",
+  "model": "Qwen2.5-0.5B",
+  "runtime": "Colab CPU",
+  "prompt": "What is 7 + 5? Reply with the number only.",
+  "observed_reply": "12",
+  "recipient_confirmed": true,
+  "broker_to_model_reply_seconds": 21.75,
+  "runtime_release_confirmed_seconds": 23.48,
+  "notes": "脱敏的人工整理实验记录，非自动生成日志；不含账号和认证信息。"
+}
